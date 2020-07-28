@@ -8,13 +8,7 @@
 
 ![image](https://user-images.githubusercontent.com/62318131/88703245-a979ea80-d136-11ea-9c20-015d92e2b543.png)
 
-3. Selanjutnya membuka rest-api, kemudian pilih database.php lalu kita memanggil database yang sudah di buat dengan naama daftar_skincare. untuk detailnya perhatikanlah gambar dibawah ini.
 
-4. selanjutnya kita harus mengaitkan lagi antara rest-api dengan database, pilih api.php, kemudian inputkan nama kolom yang berada pada database sebelumnya. untuk detailnya perhatikanlah gambar dibawah ini.
-
-5. berikutnya kita akan menjalankan localhost, dengan cara membuka CMD lalu masuk ke dalam folder daftar_skincare, kemudian ketik ng serve, maka tampilannya akan seperti pada gambar di bawah ini. dan terhadapat hasil output berupa halaman web http://localhost:4200/ halaman tersebutlah yang akan kita gunakan. untuk lebih jelasnya perhatikan gambar di bawah ini.
-
-6. Berikut adalah codingan dari halaman web login.
 
 ![image](https://user-images.githubusercontent.com/62318131/88703282-b39be900-d136-11ea-9045-b53c66bc71a2.png)
 
